@@ -1,1 +1,219 @@
+/* =========================================================
+   Plantilla The Fifth Star · estilos
+   Una sola página con secciones; el menú baja a cada una.
+   ========================================================= */
+
+/* 1. Colores y fuentes (se definen una sola vez)
+   ✏️ CAMBIA: elige TUS colores. Cambia los códigos de --principal, --acento y --naranja.
+   Puedes buscar combinaciones en coolors.co */
+:root {
+  --principal: #1E3A5F;   /* azul marino */
+  --acento: #0F9488;      /* turquesa */
+  --naranja: #EA6A12;     /* para detalles */
+  --fondo: #F6F8FB;
+  --superficie: #FFFFFF;
+  --texto: #334155;
+  --suave: #64748B;
+  --borde: #E2E8F0;
+  --chip: #E6F4F2;
+  --titulos: "Montserrat", Arial, sans-serif;
+  --cuerpo: "Inter", Arial, sans-serif;
+}
+
+/* Modo oscuro: solo se cambian los colores */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --principal: #9CC3EE; --acento: #2DD4BF; --naranja: #FB923C;
+    --fondo: #0E1726; --superficie: #16213A; --texto: #D5DEEA;
+    --suave: #94A3B8; --borde: #26344F; --chip: #12363A;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --principal: #9CC3EE; --acento: #2DD4BF; --naranja: #FB923C;
+  --fondo: #0E1726; --superficie: #16213A; --texto: #D5DEEA;
+  --suave: #94A3B8; --borde: #26344F; --chip: #12363A;
+  color-scheme: dark;
+}
+
+/* 2. Base */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--cuerpo);
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--texto);
+  background: var(--fondo);
+}
+h1, h2, h3 { font-family: var(--titulos); color: var(--principal); line-height: 1.2; text-wrap: balance; margin: 0; }
+p { margin: 0; }
+a { color: var(--acento); }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--naranja); outline-offset: 3px; }
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+
+/* Contenedor con margen a los lados (también en celulares) */
+.contenedor {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+
+/* 3. Menú fijo arriba */
+body::before {
+  content: ""; position: fixed; inset: 0 0 auto;
+  height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--superficie);
+}
+header {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5;
+  background: var(--superficie);
+  border-bottom: 1px solid var(--borde);
+}
+nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 12px; }
+.logo { font-family: var(--titulos); font-weight: 800; color: var(--principal); text-decoration: none; font-size: 1.1rem; }
+.logo span { color: var(--acento); }
+#menu { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0; padding: 0; }
+#menu a { color: var(--texto); text-decoration: none; font-size: .92rem; font-weight: 500; }
+#menu a:hover { color: var(--acento); }
+#menu-btn {
+  display: none; background: none; border: 1px solid var(--borde); border-radius: 8px;
+  color: var(--principal); font-size: 1.3rem; padding: 4px 12px; cursor: pointer;
+}
+
+/* 4. Secciones */
+section { padding-block: 64px; border-bottom: 1px solid var(--borde); }
+section:last-of-type { border-bottom: none; }
+.etiqueta {
+  font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--naranja); margin-bottom: 8px;
+}
+h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); margin-bottom: 24px; }
+.texto { max-width: 65ch; display: grid; gap: 14px; }
+
+/* Home */
+#home { padding-block: 72px 64px; }
+.home { display: grid; grid-template-columns: 180px 1fr; gap: 40px; align-items: center; }
+.foto {
+  width: 180px; aspect-ratio: 1; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--principal); color: var(--fondo);
+  font-family: var(--titulos); font-size: 3.4rem; font-weight: 800;
+  border: 6px solid var(--superficie); box-shadow: 0 0 0 2px var(--acento);
+  object-fit: cover;
+}
+#home h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 800; }
+.rol { font-size: 1.15rem; color: var(--suave); margin-top: 8px; }
+.botones { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.btn {
+  display: inline-block; padding: 10px 20px; border-radius: 999px; font-weight: 600;
+  text-decoration: none; background: var(--acento); color: var(--superficie);
+}
+.btn.borde { background: none; color: var(--principal); border: 2px solid var(--principal); }
+
+/* Education: línea de tiempo sencilla */
+.linea { display: grid; gap: 20px; border-left: 3px solid var(--acento); padding-left: 24px; max-width: 65ch; }
+.linea h3 { font-size: 1.1rem; }
+.linea .fecha { font-size: .85rem; color: var(--suave); }
+
+/* Skills: chips */
+.dos-columnas { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.dos-columnas h3 { font-size: 1.05rem; margin-bottom: 12px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.chips li { background: var(--chip); color: var(--principal); padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 500; }
+
+/* Tarjetas (proyectos y certificaciones) */
+.rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 20px; }
+.card {
+  background: var(--superficie); border: 1px solid var(--borde); border-radius: 14px;
+  padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0;
+}
+.card h3 { font-size: 1.1rem; }
+.card .tipo { font-size: .78rem; font-weight: 600; color: var(--naranja); text-transform: uppercase; letter-spacing: .08em; }
+.card .yo { font-size: .92rem; }
+.card .yo strong { color: var(--principal); }
+.tags { font-size: .82rem; color: var(--suave); margin-top: auto; padding-top: 8px; border-top: 1px dashed var(--borde); }
+
+/* Filtro de proyectos */
+.filtros { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+.filtros button {
+  font: inherit; font-size: .88rem; padding: 6px 14px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--borde); background: var(--superficie); color: var(--texto);
+}
+.filtros button[aria-pressed="true"] { background: var(--principal); color: var(--superficie); border-color: var(--principal); }
+
+/* Experiencia */
+.puesto h3 { font-size: 1.1rem; }
+.lugar { color: var(--acento); font-weight: 600; font-size: .95rem; margin-top: 2px; }
+.puesto ul { margin: 10px 0 0; padding-left: 20px; display: grid; gap: 4px; }
+
+/* Capturas de proyectos (16:9) */
+.captura {
+  width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top;
+  border-radius: 10px; border: 1px solid var(--borde); display: block;
+}
+.captura.vacia {
+  display: grid; place-items: center; background: var(--fondo);
+  border: 2px dashed var(--borde); color: var(--suave); font-size: .85rem;
+}
+
+/* Botones de cada proyecto */
+.acciones { display: flex; flex-wrap: wrap; gap: 8px; }
+.mini {
+  font-size: .85rem; font-weight: 600; padding: 6px 14px; border-radius: 999px;
+  text-decoration: none; background: var(--principal); color: var(--superficie);
+}
+.mini.borde { background: none; color: var(--principal); border: 1.5px solid var(--principal); }
+
+/* Certificaciones con insignia */
+.cert { flex-direction: row; align-items: center; gap: 16px; }
+.insignia {
+  flex: 0 0 76px; width: 76px; height: 76px; border-radius: 50%; object-fit: contain;
+  display: grid; place-items: center; font-size: .7rem; color: var(--suave);
+  background: var(--fondo); border: 2px dashed var(--borde);
+}
+.entidad { font-size: .9rem; color: var(--suave); }
+.enlace { font-size: .88rem; font-weight: 600; }
+.nota { margin-top: 16px; font-size: .88rem; color: var(--suave); max-width: 70ch; }
+
+.estrellas { color: var(--naranja); letter-spacing: .3em; font-size: 1rem; margin-bottom: 4px; }
+.intro { margin-bottom: 24px; }
+.grupos { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px; }
+.grupos h3 { font-size: 1.05rem; margin-bottom: 12px; }
+.lema { font-style: italic; margin-top: 4px; }
+
+/* Achievements */
+.historias { display: grid; gap: 20px; max-width: 70ch; }
+.historia h3 { font-size: 1.05rem; margin-bottom: 6px; }
+
+/* Contact */
+.contacto { display: grid; gap: 12px; max-width: 520px; }
+.dato { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding: 14px 18px; background: var(--superficie); border: 1px solid var(--borde); border-radius: 12px; }
+.dato span:first-child { font-weight: 600; color: var(--principal); }
+
+/* Lo que todavía falta completar */
+.pendiente { border: 2px dashed var(--naranja) !important; }
+.falta { color: var(--naranja); font-style: italic; }
+
+footer { padding-block: 28px; text-align: center; color: var(--suave); font-size: .85rem; }
+
+/* 5. Celulares */
+@media (max-width: 760px) {
+  #menu-btn { display: block; }
+  #menu { display: none; position: absolute; left: 0; right: 0; top: 100%;
+    flex-direction: column; gap: 0; background: var(--superficie);
+    border-bottom: 1px solid var(--borde);
+    padding: 8px max(16px, env(safe-area-inset-left, 0px)) 16px; }
+  #menu.abierto { display: flex; }
+  #menu a { display: block; padding: 10px 0; }
+  .home { grid-template-columns: 1fr; text-align: center; gap: 24px; }
+  .foto { margin: 0 auto; width: 150px; font-size: 2.8rem; }
+  .botones { justify-content: center; }
+  .dos-columnas { grid-template-columns: 1fr; }
+  section { padding-block: 48px; }
+}
+
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
