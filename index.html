@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- ✏️ CAMBIA: tu nombre en la descripción y en el título de la pestaña -->
+  <meta name="description" content="Professional portfolio of María Asprilla, Senior at Programa ¡Supérate!">
+  <title>María Asprilla | Portfolio</title>
+  <!-- Fuentes de Google Fonts. Puedes cambiarlas en fonts.google.com -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- =============================================================
+       PLANTILLA · THE FIFTH STAR · SENIORS 2026
+       Busca los comentarios que dicen ✏️ CAMBIA y reemplaza
+       el texto de ejemplo por tu información real, en inglés.
+       Todo lo que ves de "Alex Rivera" es un EJEMPLO.
+       ============================================================= -->
+
+  <header>
+    <nav class="contenedor" aria-label="Sections">
+      <!-- ✏️ CAMBIA: tu nombre -->
+      <a href="#home" class="logo">María<span>.</span></a>
+      <button id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+      <!-- El menú: cada enlace lleva al id de una sección. No lo cambies. -->
+      <ul id="menu">
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#journey">My Journey</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#python">Python Projects</a></li>
+        <li><a href="#web">Web Development</a></li>
+        <li><a href="#expotech">Expo Tech</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= 1. HOME ================= -->
+    <section id="home">
+      <div class="contenedor home">
+        <!-- ✏️ CAMBIA: guarda tu foto en img/profile.jpg y usa esta línea:
+             <img class="foto" src="img/profile.jpg" alt="Photo of Alex Rivera">
+             Si no tienes foto autorizada, deja tus iniciales en el círculo. -->
+        <div class="foto" role="img" aria-label="Initials of Alex Rivera">AR</div>
+        <div>
+          <p class="estrellas" aria-label="Five stars">★ ★ ★ ★ ★</p>
+          <p class="etiqueta">The Fifth Star · Seniors 2026</p>
+          <!-- ✏️ CAMBIA: tu nombre y tu aspiración profesional -->
+          <h1>María Asprilla</h1>
+          <p class="rol">Future Software Developer · Senior at Programa ¡Supérate!</p>
+          <div class="botones">
+            <a class="btn" href="#python">See my projects</a>
+            <!-- ✏️ CAMBIA: tu usuario de GitHub y de LinkedIn -->
+            <a class="btn borde" href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn borde" href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. ABOUT ME ================= -->
+    <section id="about">
+      <div class="contenedor">
+        <p class="etiqueta">About Me</p>
+        <!-- ✏️ CAMBIA: un título que te describa -->
+        <h2>I like solving problems with code</h2>
+        <div class="texto">
+          <!-- ✏️ CAMBIA: 3 o 4 líneas sobre ti: intereses, fortalezas y qué quieres estudiar -->
+          <p>I am a senior student at Programa ¡Supérate! in Panama. I enjoy programming in Python and building websites, and I like working with data to understand real problems in my community.</p>
+          <p>My strengths are teamwork and learning new tools quickly.</p>
+          <p><strong>My goal:</strong> to study Systems Engineering and work as a software developer.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. MY ¡SUPÉRATE! JOURNEY ================= -->
+    <section id="journey">
+      <div class="contenedor">
+        <p class="etiqueta">My ¡Supérate! Journey</p>
+        <h2>Three years, three stages</h2>
+        <div class="linea">
+          <!-- ✏️ CAMBIA: qué aprendiste y construiste en cada año -->
+          <article class="puesto">
+            <p class="fecha">2024 · 10th grade</p>
+            <h3>Freshman</h3>
+            <ul><li>I learned office tools and wrote my first programs.</li></ul>
+          </article>
+          <article class="puesto">
+            <p class="fecha">2025 · 11th grade</p>
+            <h3>Junior</h3>
+            <ul><li>I practiced with simulators and built my first web pages.</li></ul>
+          </article>
+          <article class="puesto">
+            <p class="fecha">2026 · 12th grade</p>
+            <h3>Senior</h3>
+            <ul>
+              <li>I programmed in Python and used AI in Databricks.</li>
+              <li>I analyzed real data with Power BI.</li>
+              <li>I presented my project at Expo Tech.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. TECHNICAL SKILLS ================= -->
+    <section id="skills">
+      <div class="contenedor">
+        <p class="etiqueta">Technical Skills</p>
+        <h2>What I work with</h2>
+        <!-- ✏️ CAMBIA: pon SOLO lo que de verdad sabes usar. Cada <li> es una etiqueta. -->
+        <div class="grupos">
+          <div>
+            <h3>Programming</h3>
+            <ul class="chips"><li>Python</li><li>Object-Oriented Programming</li></ul>
+          </div>
+          <div>
+            <h3>Web Development</h3>
+            <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Supabase</li></ul>
+          </div>
+          <div>
+            <h3>Data Analysis</h3>
+            <ul class="chips"><li>Excel</li><li>Power BI</li><li>DAX</li></ul>
+          </div>
+          <div>
+            <h3>Soft Skills</h3>
+            <ul class="chips"><li>Teamwork</li><li>Public speaking</li><li>Responsibility</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. CERTIFICATIONS ================= -->
+    <section id="certifications">
+      <div class="contenedor">
+        <p class="etiqueta">Certifications</p>
+        <h2>Certifications</h2>
+        <div class="rejilla">
+          <!-- ✏️ CAMBIA: una tarjeta por certificación.
+               Guarda la insignia en img/certifications/ y cambia el <div class="insignia"> por:
+               <img class="insignia" src="img/certifications/mo-211.png" alt="Excel Expert badge">
+               Copia el enlace de verificación desde Credly o Microsoft Learn. -->
+          <article class="card cert">
+            <div class="insignia" aria-hidden="true">Badge</div>
+            <div>
+              <h3>Microsoft Excel Expert (MO-211)</h3>
+              <p class="entidad">Microsoft · 2026</p>
+              <a class="enlace" href="#" target="_blank" rel="noopener">Verify credential ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. PYTHON PROJECTS ================= -->
+    <section id="python">
+      <div class="contenedor">
+        <p class="etiqueta">Python Projects</p>
+        <h2>Programming and Data Analysis</h2>
+        <div class="rejilla">
+          <!-- ✏️ CAMBIA: una tarjeta (<article>) por proyecto. Copia y pega la tarjeta para agregar otro.
+               Guarda la captura en img/projects/ y cambia el <div class="captura vacia"> por:
+               <img class="captura" src="img/projects/nombre.png" alt="Screenshot of ..."> -->
+          <article class="card">
+            <div class="captura vacia">Project screenshot</div>
+            <p class="tipo">Python · 2026</p>
+            <h3>Student Grades Manager</h3>
+            <p><strong>Problem:</strong> teachers spend a lot of time calculating averages by hand.</p>
+            <p><strong>Solution:</strong> a Python program with classes that saves grades and calculates averages.</p>
+            <p class="yo"><strong>My contribution:</strong> I programmed the Student and Course classes and the menu.</p>
+            <p><strong>What I learned:</strong> how to organize code with object-oriented programming.</p>
+            <p class="tags">Python · OOP</p>
+            <div class="acciones">
+              <!-- ✏️ CAMBIA: enlace al repositorio del proyecto -->
+              <a class="mini borde" href="https://github.com/your-username/project-name" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="captura vacia">Project screenshot</div>
+            <p class="tipo">Data analysis · 2026</p>
+            <h3>Social Aid in Panama City</h3>
+            <p><strong>Problem:</strong> where does the social aid of the Mayor's Office of Panama go?</p>
+            <p><strong>Solution:</strong> a Power BI dashboard with a map, built with real open data.</p>
+            <p class="yo"><strong>My contribution:</strong> I cleaned six Excel files, created DAX measures and designed the map page.</p>
+            <p><strong>What I learned:</strong> real data always needs cleaning before it can be analyzed.</p>
+            <p class="tags">Power BI · Power Query · DAX</p>
+            <div class="acciones">
+              <a class="mini borde" href="https://github.com/your-username/project-name" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7. WEB DEVELOPMENT ================= -->
+    <section id="web">
+      <div class="contenedor">
+        <p class="etiqueta">Web Development</p>
+        <h2>Web Projects</h2>
+        <div class="rejilla">
+          <!-- ✏️ CAMBIA: tus proyectos con HTML, CSS, JavaScript o Supabase -->
+          <article class="card">
+            <div class="captura vacia">Project screenshot</div>
+            <p class="tipo">Website · 2025</p>
+            <h3>Community Library</h3>
+            <p><strong>Problem:</strong> our community library kept its book list on paper.</p>
+            <p><strong>Solution:</strong> a web page connected to Supabase to search and register books.</p>
+            <p class="yo"><strong>My contribution:</strong> I designed the database and programmed the search page.</p>
+            <p><strong>What I learned:</strong> how a website connects to a database.</p>
+            <p class="tags">HTML · CSS · JavaScript · Supabase</p>
+            <div class="acciones">
+              <!-- ✏️ CAMBIA: "Live demo" solo si el proyecto está publicado -->
+              <a class="mini" href="#" target="_blank" rel="noopener">Live demo</a>
+              <a class="mini borde" href="https://github.com/your-username/project-name" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 8. EXPO TECH ================= -->
+    <section id="expotech">
+      <div class="contenedor">
+        <p class="etiqueta">Expo Tech</p>
+        <h2>Expo Tech</h2>
+        <!-- ✏️ CAMBIA: tu proyecto de Expo Tech. Pide permiso antes de publicar fotos donde salgan compañeros. -->
+        <article class="card" style="max-width: 70ch;">
+          <div class="captura vacia">Expo Tech photo</div>
+          <h3>Smart Recycling Bin</h3>
+          <p><strong>Problem:</strong> students at our center did not separate their waste.</p>
+          <p><strong>Solution:</strong> a prototype that shows on a screen which bin each item goes in.</p>
+          <p><strong>My role:</strong> programmer. I wrote the code for the screen and explained the project to the judges.</p>
+          <p><strong>Technologies:</strong> Python, HTML, CSS.</p>
+          <p><strong>What I learned:</strong> to explain a technical idea in simple words.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= 9. ACHIEVEMENTS ================= -->
+    <section id="achievements">
+      <div class="contenedor">
+        <p class="etiqueta">Achievements</p>
+        <h2>Achievements and Values in Action</h2>
+        <!-- ✏️ CAMBIA: insignias, reconocimientos, capacitaciones o servicio comunitario.
+             Cuenta una experiencia real en 2 o 3 líneas. -->
+        <div class="historias">
+          <div class="historia">
+            <h3>Peer tutor</h3>
+            <p>I helped two classmates with Python before the final exam. Explaining the code to them helped me understand it better.</p>
+          </div>
+          <div class="historia">
+            <h3>Community clean-up day</h3>
+            <p>I volunteered with my ¡Supérate! group to clean a park in my neighborhood.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 10. CONTACT ================= -->
+    <section id="contact">
+      <div class="contenedor">
+        <p class="etiqueta">Contact</p>
+        <h2>Let's connect</h2>
+        <!-- ✏️ CAMBIA: solo correo profesional y enlaces.
+             NUNCA pongas tu cédula, dirección, teléfono ni fecha de nacimiento. -->
+        <div class="contacto">
+          <div class="dato"><span>Email</span><span>alex.rivera.dev@example.com</span></div>
+          <div class="dato"><span>GitHub</span><a href="https://github.com/your-username" target="_blank" rel="noopener">github.com/your-username ↗</a></div>
+          <div class="dato"><span>LinkedIn</span><a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener">linkedin.com/in/your-username ↗</a></div>
+          <div class="dato"><span>Location</span><span>Panama</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <!-- ✏️ CAMBIA: tu nombre -->
+    <p>© <span id="anio">2026</span> Alex Rivera · The Fifth Star · Programa ¡Supérate!</p>
+    <p class="lema">From learning to professional excellence.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
