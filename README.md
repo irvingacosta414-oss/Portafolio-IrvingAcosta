@@ -1,4 +1,4 @@
-# [Your Name] · Professional Portfolio
+# [Irving Acosta] · Professional Portfolio
 
 My professional digital portfolio for **The Fifth Star** (Seniors 2026, Programa ¡Supérate!).
 
@@ -21,4 +21,4 @@ Home · About Me · My ¡Supérate! Journey · Technical Skills · Certification
 
 ## Author
 
-[Your Name] · Programa ¡Supérate! · 2026
+[Irving Acosta] · Programa ¡Supérate! · 2026
